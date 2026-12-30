@@ -5,11 +5,11 @@
 **Default branch:** `main`  
 **Primary language:** Python  
 **Status:** Diligence briefing only. **No acquisition has occurred** by virtue of this file.  
-**License:** Proprietary â€” sale, written commercial license, or completed asset transfer required (see root `LICENSE`).  
+**License:** [MIT](./LICENSE).
 **Valuation:** Not stated.  
 **Contact:** GitHub [@theworker02](https://github.com/theworker02) Â· [thanks.dev/u/gh/theworker02](https://thanks.dev/u/gh/theworker02)
 
-> Cloning or forking this repository does **not** grant production, redistribution, SaaS, OEM, or commercial rights.
+> The MIT License permits production use, redistribution, SaaS, OEM and commercial use.
 
 ---
 
@@ -17,7 +17,7 @@
 
 <img src="assets/logo.svg" alt="Open Reason" width="120" height="120"> <strong>An open, verified dataset for coding, science, mathematics, and human reasoning.</strong><br> Provenance-aware. License-gated. Independently checked. Reproducible.
 
-**Why a buyer cares:** or: theworker02/open-reason-large / theworker02/open-reason-medium / theworker02/open-reason-small packages transferable product IP â€” source, docs, in-repo brand assets, and a diligence room under `docs/acquisition/` â€” under a clear proprietary posture so diligence can proceed without mistaking the repo for open source.
+**Why a buyer cares:** The source, documentation, brand assets and diligence materials in `docs/acquisition/` are available for review. The software uses the MIT License.
 
 ---
 
@@ -28,7 +28,7 @@
 | Product | or: theworker02/open-reason-large / theworker02/open-reason-medium / theworker02/open-reason-small |
 | Repo | `theworker02/open-reason` |
 | Language | Python |
-| Open source? | **No** â€” proprietary |
+| Open source? | Yes, MIT |
 | Rightsholder | theworker02 |
 | Diligence pack | `docs/acquisition/` |
 
@@ -41,7 +41,7 @@
 - **Large CPU model** [`theworker02/open-reason-large`](https://huggingface.co/theworker02/open-reason-large) is a 91,544,064-parameter GPT-2-style causal LM (CPU, not 1B).
 - **XL CPU model** [`theworker02/open-reason-xl`](https://huggingface.co/theworker02/open-reason-xl) is a 443,719,680-parameter GPT-2-style causal LM (CPU, not 1B). Weights are on the Hub, not in git.
 - `open-reason build` writes local `data/release/`. Those `*.parquet` / `*.jsonl` shards are gitignored. A committed sample lives in `data/sample/`.
-- Project: [Apache 2.0](LICENSE)
+- Project code: [MIT](LICENSE)
 - Per-row `provenance.license_spdx` records upstream SPDX (GitHub MIT/BSD/Apache snippets, SO-inspired original rows)
 - Share-alike and non-commercial third-party text is not relicensed into this release
 - Quality over scale: this is a foundation, not a web dump
@@ -51,7 +51,7 @@
 
 ## 3. Problem / opportunity
 
-Teams evaluating or: theworker02/open-reason-large / theworker02/open-reason-medium / theworker02/open-reason-small typically need either (a) a commercial right to run or embed it, or (b) outright ownership of the Product IP for strategic build-out. Public GitHub visibility without a proprietary license creates false assumptions about free production use. This brief and the linked data room make the commercial path explicit.
+Teams can run or embed the software under the MIT License. This brief and the linked data room cover the separate option of acquiring product assets.
 
 ---
 
@@ -161,7 +161,7 @@ Commercial terms (price, earnouts, escrow) are negotiated under NDA with counsel
 
 | Document | Purpose |
 |----------|---------|
-| `LICENSE` | Proprietary â€” no default grant |
+| `LICENSE` | MIT License |
 | `docs/acquisition/README.md` | Data-room index |
 | `docs/acquisition/EXECUTIVE_SUMMARY.md` | One-page thesis |
 | `README.md` | Product overview |

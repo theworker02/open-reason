@@ -24,7 +24,7 @@
 | **XL model** (443,719,680 params, CPU) | https://huggingface.co/theworker02/open-reason-xl |
 | **Site** | https://theworker02.github.io/open-reason/ |
 
-Full Parquet/JSONL shards are on Hugging Face, not GitHub. Project license is Apache-2.0 only.
+Full Parquet/JSONL shards are on Hugging Face, not GitHub. Project code uses the MIT License.
 
 ```python
 from datasets import load_dataset
@@ -217,7 +217,7 @@ JSON Schema: [`schemas/`](schemas/).
 
 ## Licensing
 
-- Project: [Apache 2.0](LICENSE)
+- Project code: [MIT](LICENSE)
 - Per-row `provenance.license_spdx` records upstream SPDX (GitHub MIT/BSD/Apache snippets, SO-inspired original rows)
 - Share-alike and non-commercial third-party text is not relicensed into this release
 
@@ -284,7 +284,7 @@ Also see [`CITATION.cff`](CITATION.cff).
 
 ## License & acquisition
 
-This project is **proprietary**. Production use, redistribution, and commercial deployment require a written commercial license or completed acquisition. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02).
+The MIT License permits production use, redistribution and commercial deployment. See [LICENSE](./LICENSE) and [ACQUISITION.md](./ACQUISITION.md). Contact [@theworker02](https://github.com/theworker02).
 
 ## Acquisition diligence
 
